@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101211" />
+  <meta name="description" content="Mehul Dinesh — engineering, research, and Model UN." />
+  <meta property="og:title" content="Mehul Dinesh — The Field" />
+  <meta property="og:description" content="Software engineering, AI research, five projects, and Model UN leadership." />
+  <meta property="og:type" content="website" />
+  <title>Mehul Dinesh — The Field</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Mehul Dinesh home"><span class="mark">M<span>.</span></span><span>MEHUL DINESH</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#mun">MUN</a><a href="#about">About</a>
+    </nav>
+    <a class="top-contact" href="assets/resume/Mehul_Dinesh_Resume.pdf" download aria-label="Download engineering resume">Resume <span>↧</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ENGINEERING · RESEARCH · DEBATE <span class="mono">/ 01</span></div>
+        <h1>Building at the<br><em>edges of ideas.</em></h1>
+        <p class="hero-lede">I'm Mehul — an engineer at State Street, a researcher exploring how intelligent systems behave, and a Model UN chair who enjoys turning complexity into clarity.</p>
+        <div class="hero-actions"><a class="button button-primary" href="mailto:mehul.dinu@gmail.com">Start a conversation <span>↗</span></a><a class="text-link" href="#achievements">Explore the field <span>↓</span></a></div>
+        <div class="hero-meta"><span>COIMBATORE, INDIA</span><span class="meta-line"></span><span>AVAILABLE FOR GOOD IDEAS</span></div>
+      </div>
+      <div class="hero-art" aria-label="Interactive field of flowing strands. Move your pointer across it.">
+        <canvas id="field-canvas" aria-hidden="true"></canvas>
+        <div class="art-label art-label-top">FIELD STUDY <span>001—∞</span></div>
+        <div class="art-coordinate">11°00' N<br>76°58' E</div>
+        <div class="art-label art-label-bottom"><span>STRUCTURE / SIGNAL / MOTION</span><span class="live-dot">● LIVE</span></div>
+        <div class="art-ring" aria-hidden="true"></div>
+      </div>
+      <div class="hero-foot"><span>SCROLL TO EXPLORE</span><span class="scroll-mark">↓</span><span class="mono">PORTFOLIO — 2026</span></div>
+    </section>
+
+    <section class="intro-strip section-shell" id="work">
+      <div class="section-index">01 / CURRENT CHAPTER</div>
+      <div class="intro-main"><h2>Curiosity is the<br><span>starting point.</span></h2><div class="intro-detail"><p>I work across software engineering, applied AI and collaborative leadership. My favourite problems sit where systems meet people: making technology useful, resilient and understandable.</p><a class="arrow-link" href="#projects">See what I've built <span>↗</span></a></div></div>
+      <div class="experience-grid">
+        <article class="experience-item"><div class="exp-top"><span>01</span><span class="status-dot"></span></div><h3>State Street</h3><p>Associate 2 · Software Engineering</p><small>JUL 2026 — PRESENT</small></article>
+        <article class="experience-item"><div class="exp-top"><span>02</span><span class="status-dot muted"></span></div><h3>State Street</h3><p>Software Engineer Intern · Bengaluru</p><small>JAN 2026 — JUL 2026</small></article>
+        <article class="experience-item"><div class="exp-top"><span>03</span><span class="status-dot muted"></span></div><h3>Tech Mahindra</h3><p>Software Engineering Summer Intern</p><small>JUL 2025 — AUG 2025</small></article>
+      </div>
+    </section>
+
+    <section class="research-section section-shell" id="research">
+      <div class="section-heading"><div><div class="section-index">02 / QUESTIONS, MADE TANGIBLE</div><h2>Research you can explore<span class="accent">.</span></h2></div><p>Four research papers, opened up through clear explanations and small experiments. Each one follows its own line of inquiry.</p></div>
+      <div class="paper-grid">
+        <article class="paper-lab" data-paper="mint">
+          <div class="paper-top"><span class="paper-index">R / 01</span><span class="tag">PUBLISHED · IEEE NMITCON 2025</span></div>
+          <h3>MINT</h3><p class="paper-subtitle">Meta-Learning for Intelligent Prompt Creation</p>
+          <p class="paper-question">Can a model learn to write better prompts for different tasks and goals?</p>
+          <div class="paper-story"><div><span class="micro-label">WHY WE DID IT</span><p>Hand-writing and tuning prompts takes time. A prompt that works for one goal may not work for another. We explored whether a system could adapt prompts to the task and the user's intent.</p></div><div><span class="micro-label">THE IDEA</span><p>MINT encodes the task, goal and content type, generates a tailored prompt, then uses feedback to refine it.</p></div></div>
+          <div class="mini-lab mint-lab"><div class="lab-heading"><span>TRY THE IDEA</span><span class="lab-status">PROMPT STUDIO</span></div><label for="mint-goal">What should the generated prompt optimize for?</label><select id="mint-goal"><option value="inform">Explain clearly</option><option value="persuade">Persuade an audience</option><option value="entertain">Make it engaging</option></select><label for="mint-task">Task</label><input id="mint-task" value="Explain how solar panels work" maxlength="100"><button class="lab-button" id="mint-run" type="button">Generate an adapted prompt</button><output class="lab-output" id="mint-output" aria-live="polite">Choose a goal and generate a prompt to see how intent changes the instructions.</output></div>
+          <div class="paper-foot"><p><strong>What to keep in mind</strong><br>Meta-learning and feedback add training cost; the approach also depends on clear task descriptions.</p><a class="paper-pdf" data-pdf="mint.pdf" href="papers/mint.pdf" hidden>Read paper PDF ↗</a><span class="pdf-pending" data-pdf-pending="mint.pdf">Paper PDF slot · add <code>papers/mint.pdf</code></span></div>
+        </article>
+        <article class="paper-lab" data-paper="defence">
+          <div class="paper-top"><span class="paper-index">R / 02</span><span class="tag">PSG RESEARCH CONCLAVE 2026 · BEST PAPER</span></div>
+          <h3>Dynamic Defence</h3><p class="paper-subtitle">Reinforcement Learning Based Framework for Dynamic Defense in Adversarial Environments</p>
+          <p class="paper-question">Can an AI choose how to clean a manipulated image—and know when to stop?</p>
+          <div class="paper-story"><div><span class="micro-label">WHY WE DID IT</span><p>Small, deliberate image changes can mislead classifiers. Applying the same filters to every image can also damage clean inputs, so the defence needs to adapt.</p></div><div><span class="micro-label">THE IDEA</span><p>A reinforcement-learning agent chooses a sequence of image transformations or stops when further processing is unnecessary.</p></div></div>
+          <div class="mini-lab defence-lab"><div class="lab-heading"><span>TRY THE IDEA</span><span class="lab-status">ADAPTIVE FILTER LOOP</span></div><div class="signal-demo" id="defence-signal" data-step="0"><div class="signal-noise"></div><div class="signal-core">IMAGE<br>INPUT</div><div class="signal-scan"></div></div><div class="lab-metrics"><span>Defence steps <b id="defence-step">0 / 5</b></span><span>Signal clarity <b id="defence-clarity">No action yet</b></span></div><div class="lab-actions"><button class="lab-button" id="defence-step-btn" type="button">Apply next action</button><button class="lab-button secondary" id="defence-reset" type="button">Reset</button></div><p class="lab-caption" id="defence-caption" aria-live="polite">The agent inspects the input, applies a transformation only when useful, and can stop early.</p></div>
+          <div class="paper-foot"><p><strong>What to keep in mind</strong><br>Evaluation used a specific ultrasound dataset and classifier. Results vary by attack; this is research, not a clinical product.</p><a class="paper-pdf" data-pdf="defence.pdf" href="papers/defence.pdf" hidden>Read paper PDF ↗</a><span class="pdf-pending" data-pdf-pending="defence.pdf">Paper PDF slot · add <code>papers/defence.pdf</code></span></div>
+        </article>
+        <article class="paper-lab" data-paper="spear">
+          <div class="paper-top"><span class="paper-index">R / 03</span><span class="tag tag-muted">RESEARCH · PUBLICATION STATUS UNCONFIRMED</span></div>
+          <h3>SPEAR</h3><p class="paper-subtitle">Secure Processing of Encrypted Audio for Recognition</p>
+          <p class="paper-question">Can a system compare voice identities without exposing the underlying voice data?</p>
+          <div class="paper-story"><div><span class="micro-label">WHY WE DID IT</span><p>Voice can act as a biometric identifier, but raw voice data is sensitive. Authentication systems need to balance usefulness with privacy.</p></div><div><span class="micro-label">THE IDEA</span><p>SPEAR explores homomorphic encryption: selected computations can be performed on protected representations without first decrypting them.</p></div></div>
+          <div class="mini-lab spear-lab"><div class="lab-heading"><span>TRY THE IDEA</span><span class="lab-status">PRIVACY LENS</span></div><div class="privacy-flow"><div class="privacy-node"><span>VOICE</span><b>♪</b><small>Raw signal</small></div><span class="flow-arrow">→</span><div class="privacy-node encrypted"><span>PROTECTED</span><b>▦</b><small>Encrypted form</small></div><span class="flow-arrow">→</span><div class="privacy-node result"><span>COMPARE</span><b>≈</b><small>Similarity only</small></div></div><button class="lab-button" id="spear-toggle" type="button" aria-pressed="false">Show what the service can see</button><p class="lab-caption" id="spear-caption" aria-live="polite">The service receives a protected representation. This concept demo is not performing real encryption or voice recognition.</p></div>
+          <div class="paper-foot"><p><strong>What to keep in mind</strong><br>This is a research prototype direction. Security, accuracy, latency and deployment suitability require further validation.</p><a class="paper-pdf" data-pdf="spear.pdf" href="papers/spear.pdf" hidden>Read paper PDF ↗</a><span class="pdf-pending" data-pdf-pending="spear.pdf">Paper PDF slot · add <code>papers/spear.pdf</code></span></div>
+        </article>
+        <article class="paper-lab" data-paper="cat-sr">
+          <div class="paper-top"><span class="paper-index">R / 04</span><span class="tag">PRESENTED · ICCT-SD 2026 · PAPER 157</span></div>
+          <h3>CAT-SR</h3><p class="paper-subtitle">Cross-Market Attention Transfer for Seller Recommendations</p>
+          <p class="paper-question">Can a seller use what a model learns in one country to make better product decisions in another?</p>
+          <div class="paper-story"><div><span class="micro-label">WHY WE DID IT</span><p>When sellers enter a new market, they may have little local sales history. Many recommenders focus on clicks and ratings, while sellers also need to think about pricing, inventory, sales velocity and competition.</p></div><div><span class="micro-label">THE IDEA</span><p>CAT-SR uses market-aware attention to transfer useful patterns between regions, predicts the next product a customer may consider, and estimates five seller-focused business factors. A novelty-aware ranking step balances relevance with less-obvious products.</p></div></div>
+          <div class="mini-lab market-lab"><div class="lab-heading"><span>TRY THE IDEA</span><span class="lab-status">CROSS-MARKET EXPLORER</span></div>
+            <label for="cat-market">Choose a destination market</label><select id="cat-market"><option value="UK">United Kingdom (UK)</option><option value="US">United States (US)</option></select>
+            <label for="cat-focus">What should the seller focus on?</label><select id="cat-focus"><option value="balanced">Balanced recommendation</option><option value="price">Price competitiveness</option><option value="inventory">Inventory health</option><option value="velocity">Sales velocity</option><option value="novelty">Discover less-popular products</option></select>
+            <div class="market-compare"><div><span>SOURCE MARKET</span><b>US</b><small>Observed product sequences</small></div><div class="transfer-arrow">⇢</div><div><span>DESTINATION</span><b id="cat-destination">UK</b><small id="cat-destination-note">Limited local history</small></div></div>
+            <button class="lab-button" id="cat-transfer" type="button">Explore transferred signals</button>
+            <output class="lab-output" id="cat-output" aria-live="polite">Choose a seller priority and explore how shared patterns could inform a new market. This is a fictional teaching example, not a live recommendation.</output>
+            <p class="lab-caption">The real research combines cross-market attention, multi-task prediction and novelty-aware ranking. This interaction is a simplified explanation, not the CAT-SR model.</p>
+          </div>
+          <div class="paper-foot"><p><strong>What to keep in mind</strong><br>The presentation describes experiments on US and UK electronics data from 2014–2018. The authors identify limits around older data, one product category and two markets; further validation is needed before generalising to other regions or categories.</p><p><strong>Authors</strong><br>Sudha Sadasivam G, Richard Samuel D, Arun U S, Mehul Dinesh, Amitha Lakshmi Raj and Haziq M.</p><p><strong>Presentation</strong><br>ICCT-SD 2026, GNDEC Ludhiana, in collaboration with NIT Delhi · 1–3 April 2026 · Paper ID 157 · Presented by Mehul Dinesh. Proceedings publication status is not confirmed here.</p><a class="paper-pdf" data-pdf="cat-sr.pdf" href="papers/cat-sr.pdf" hidden>Read CAT-SR paper PDF ↗</a><span class="pdf-pending" data-pdf-pending="cat-sr.pdf">Paper PDF slot · add <code>papers/cat-sr.pdf</code></span></div>
+        </article>
+      </div>
+      <p class="research-note">All mini-labs are simplified teaching models. They demonstrate the intuition behind a method; they do not run the research code or reproduce reported experiments.</p>
+    </section>
+    <section class="projects-section section-shell" id="projects">
+      <div class="section-heading"><div><div class="section-index">03 / SELECTED BUILDS</div><h2>Things I've made<span class="accent">.</span></h2></div><p>Software, prototypes and experiments — built to solve a real problem or explore a better way to do something.</p></div>
+      <div class="project-list project-list-expanded">
+        <article class="project-row"><div class="project-count">01</div><div class="project-content"><h3>Veronica</h3><p>A full-stack Jarvis-style voice assistant with wake-word and push-to-talk speech pipelines, Spotify Web Playback SDK control, multi-document RAG over Qdrant, a sandboxed tool-using agent planner/executor with SSE streaming, screen vision, persistent JSON/Markdown memory, PDF↔DOCX conversion, and a 500-particle audio-reactive canvas UI.</p><div class="project-tags">WHISPER / OLLAMA / GEMINI / QDRANT / AGENTIC TOOLS / VISION / SPOTIFY / FASTAPI / REACT / DOCKER</div><a class="project-link" href="https://github.com/EgoisticPotato/Veronica" target="_blank" rel="noreferrer">Explore repository ↗</a></div><div class="project-visual visual-veronica"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="orb-core">V</div></div></article>
+        <article class="project-row"><div class="project-count">02</div><div class="project-content"><h3>Kaizen <span class="project-alias">/ ASAPP</span></h3><p>An airline customer-service AI assistant combining an 18-class fine-tuned Transformer intent classifier, confidence-gated human feedback logging (85% threshold), and intent-scoped Retrieval-Augmented Generation powered by Gemini. Listed once to avoid duplicating the ASAPP project identity.</p><div class="project-tags">REACT / TAILWIND / FASTAPI / PYTORCH / TRANSFORMERS / LANGCHAIN / GEMINI / RAG</div><small class="project-caveat">Fork of Steve-B17/Team_Kaizen · team project</small><a class="project-link" href="https://github.com/EgoisticPotato/Kaizen" target="_blank" rel="noreferrer">Explore repository ↗</a></div><div class="project-visual visual-kaizen"><div class="stack stack-one"></div><div class="stack stack-two"></div><div class="stack stack-three"></div></div></article>
+        <article class="project-row"><div class="project-count">03</div><div class="project-content"><h3>ReZero</h3><p>A misinformation verification platform combining AI-generated content detection across text (RoBERTa), images (ViT), and video frames (OpenCV) with Tavily-grounded fact-checking via local Ollama (Mistral), PDF text extraction, and a React 19 dashboard.</p><div class="project-tags">FASTAPI / PYTORCH / ROBERTA / VIT / OPENCV / TAVILY / OLLAMA / MISTRAL / REACT / FIREBASE</div><small class="project-caveat">Collaborative repository · R1ch3rd/ReZero</small><a class="project-link" href="https://github.com/R1ch3rd/ReZero" target="_blank" rel="noreferrer">Explore repository ↗</a></div><div class="project-visual visual-rezero"><div class="rezero-loop">↻</div></div></article>
+        <article class="project-row"><div class="project-count">04</div><div class="project-content"><h3>JurisVision</h3><p>A full-stack legal tech web application for innovators featuring side-by-side patent PDF similarity analysis (TF-IDF, LSI, LDA, Doc2Vec), Gemini-assisted AI-text detection, a legal chatbot, and a lawyer directory backed by Firebase.</p><div class="project-tags">FASTAPI / GENSIM / SCIKIT-LEARN / NLTK / GEMINI / REACT / MUI / FIREBASE</div><small class="project-caveat">Fork of Saminathan-77/JurisVision · team project</small><a class="project-link" href="https://github.com/EgoisticPotato/JurisVision" target="_blank" rel="noreferrer">Explore repository ↗</a></div><div class="project-visual visual-juris"><div class="juris-frame">§<span>IP</span></div></div></article>
+        <article class="project-row"><div class="project-count">05</div><div class="project-content"><h3>PixelPerfect</h3><p>An AI-powered image workspace for Stable Diffusion v1.4 generation, ESRGAN enhancement, captioning, Gemini 2.5 Pro searchable summaries, ORB/SSIM duplicate detection, and semantic image search backed by Firebase Storage and Firestore. Third prize at PSG Ideathon 2024.</p><div class="project-tags">FASTAPI / PYTORCH / STABLE DIFFUSION / ESRGAN / GEMINI / OPENCV / FIREBASE / REACT</div><small class="project-caveat">Fork of lohithgsk/PixelPerfect · team project</small><a class="project-link" href="https://github.com/EgoisticPotato/PixelPerfect" target="_blank" rel="noreferrer">Explore repository ↗</a></div><div class="project-visual visual-pixel"><div class="pixel-grid"></div><div class="pixel-cursor"></div></div></article>
+      </div>
+    </section>
+
+    <section class="achievement-section section-shell" id="achievements">
+      <div class="section-heading achievement-heading"><div><div class="section-index">04 / THE ACHIEVEMENT ARCHIVE</div><h2>Proof, in another form<span class="accent">.</span></h2></div><p>Seven moments, reimagined as dimensional studies.</p></div>
+      <div class="achievement-layout">
+        <div class="achievement-rail"><div class="rail-top"><span>ARCHIVE INDEX</span><span id="archive-count">07 OBJECTS</span></div><div id="achievement-list" class="achievement-list" role="listbox" aria-label="Achievement artefacts">
+          <button class="achievement-choice active" data-id="code" role="option" aria-selected="true"><span class="choice-no">01</span><span class="choice-name">Code-O-Bingo</span><span class="choice-award">1ST PLACE</span><span class="choice-arrow">↗</span></button>
+          <button class="achievement-choice" data-id="quiz" role="option" aria-selected="false"><span class="choice-no">02</span><span class="choice-name">Quiz Quest</span><span class="choice-award">2ND PLACE</span><span class="choice-arrow">↗</span></button>
+          <button class="achievement-choice" data-id="ideathon" role="option" aria-selected="false"><span class="choice-no">03</span><span class="choice-name">Ideathon 2024</span><span class="choice-award">3RD PRIZE</span><span class="choice-arrow">↗</span></button>
+          <button class="achievement-choice" data-id="cipher" role="option" aria-selected="false"><span class="choice-no">04</span><span class="choice-name">OE-Cipher</span><span class="choice-award">1ST PLACE</span><span class="choice-arrow">↗</span></button>
+          <button class="achievement-choice" data-id="hack" role="option" aria-selected="false"><span class="choice-no">05</span><span class="choice-name">PSG HackSphere '25</span><span class="choice-award">3RD PRIZE</span><span class="choice-arrow">↗</span></button>
+          <button class="achievement-choice" data-id="breach" role="option" aria-selected="false"><span class="choice-no">06</span><span class="choice-name">Breach II: HackTheWorld</span><span class="choice-award">COMMENDATION</span><span class="choice-arrow">↗</span></button>
+          <button class="achievement-choice" data-id="axios" role="option" aria-selected="false"><span class="choice-no">07</span><span class="choice-name">AXIOS 2024</span><span class="choice-award participation">PARTICIPATION</span><span class="choice-arrow">↗</span></button>
+        </div></div>
+        <div class="artefact-stage" id="artefact-stage">
+          <div class="stage-top"><span id="stage-category">COMPETITIVE PROGRAMMING</span><span class="mono" id="stage-id">MD / 001</span></div>
+          <div class="object-world" id="object-world" tabindex="0" role="img" aria-label="Three-dimensional abstract artefact representing Code-O-Bingo. Use the rotate controls to inspect it.">
+            <div class="object-shadow"></div>
+            <div class="artefact artefact-code" id="artefact"><div class="object-core"></div><div class="object-ring ring-one"></div><div class="object-ring ring-two"></div><div class="object-ring ring-three"></div><div class="object-plate plate-one"></div><div class="object-plate plate-two"></div><div class="object-plate plate-three"></div><div class="object-spine"></div><div class="object-glint"></div></div>
+          </div>
+          <div class="stage-controls"><button id="rotate-left" type="button">Turn left</button><button id="rotate-right" type="button">Turn right</button><button id="reset-object" type="button">Reset</button><button id="auto-rotate" type="button" aria-pressed="true">Pause motion</button></div>
+          <div class="achievement-detail"><div class="detail-kicker" id="detail-kicker">01 / FIRST PLACE</div><h3 id="detail-title">Code-O-Bingo</h3><p id="detail-description">Secured first place in Code-O-Bingo, organised by the Computer Science and Engineering Association at PSG College of Technology.</p><div class="detail-meta"><div><span>EVENT DATE</span><strong id="detail-date">14 NOV 2023</strong></div><div><span>RECOGNITION</span><strong id="detail-recognition">1ST PLACE</strong></div><div><span>FORMAT</span><strong id="detail-team">INDIVIDUAL</strong></div></div></div>
+        </div>
+      </div>
+      <div class="achievement-footnote"><span>THE OBJECTS ARE ORIGINAL INTERPRETATIONS, NOT SCANS.</span><span>THE FIELD / COLLECTION 001</span></div>
+    </section>
+
+    <section class="leadership-section section-shell" id="leadership">
+      <div class="section-heading"><div><div class="section-index">05 / PEOPLE & PERSPECTIVE</div><h2>Leadership is a team sport<span class="accent">.</span></h2></div><p>Creating the conditions for people to contribute, learn and do their best work.</p></div>
+      <div class="leadership-grid"><article class="leadership-card"><div class="leadership-mark">EYE<span> / PSG</span></div><div class="leadership-date">JUL 2024 — JUL 2026</div><h3>The Eye</h3><p>Administrative Secretary, then Publicity & Design Lead. Led administration, event logistics, digital outreach and cross-team coordination. Helped organise EtherXSummit, engaging 100+ students.</p></article><article class="leadership-card"><div class="leadership-mark rotary-mark">R<span>✳</span></div><div class="leadership-date">COMMUNITY INITIATIVES</div><h3>Rotary (Annet)</h3><p>Project Chairperson for community events, bringing people together around shared goals and practical action.</p></article><article class="leadership-card"><div class="leadership-mark mun-mark">MUN<span> / DELEGATE · CHAIR</span></div><div class="leadership-date">2025 — 2026</div><h3>Model United Nations</h3><p>Delegate at 12+ conferences, with 9 awards. Chaired six committees and served as vice-chair of two. Best Delegate, UN Security Council, Kumaraguru MUN 2026.</p><a href="#mun" class="arrow-link">Explore the MUN record <span>↓</span></a></article></div>
+    </section>
+
+
+    <section class="mun-section section-shell" id="mun">
+      <div class="section-heading"><div><div class="section-index">06 / DIPLOMACY & LEADERSHIP</div><h2>From delegate to dais<span class="accent">.</span></h2></div><p>Model United Nations has been a second classroom—one built around research, negotiation, crisis response and helping a room of delegates do their best work.</p></div>
+      <div class="mun-stats"><div><strong>12+</strong><span>Conferences</span></div><div><strong>9</strong><span>Listed awards</span></div><div><strong>8</strong><span>Executive Board roles</span></div></div>
+      <div class="mun-columns"><div><h3>Delegate record</h3><ol class="mun-list"><li><span>2024 · Amrita MUN</span><b>UNHRC · Special Mention</b></li><li><span>2024 · Kumaraguru MUN</span><b>UNSC · High Commendation</b></li><li><span>2024 · Anokha (Amrita)</span><b>High Commendation</b></li><li><span>2024 · Civitas</span><b>ECOSOC · High Commendation</b></li><li><span>2024 · INDIA MUN</span><b>UNHRC · High Commendation</b></li><li><span>2025 · Anokha (Amrita)</span><b>Special Mention</b></li><li><span>2025 · VITCMUN</span><b>UNCCC · Honorable Mention</b></li><li><span>2026 · SOEL MUN</span><b>UNHRC · Honorable Mention</b></li><li><span>2026 · Kumaraguru MUN</span><b>UNSC · Best Delegate</b></li></ol></div><div><h3>Executive Board</h3><ol class="mun-list"><li><span>2025 · IIMUN Tiruppur</span><b>WHO · Vice-Chair</b></li><li><span>2025 · SNS AIMUN</span><b>UNGA · Chair</b></li><li><span>2026 · SIMUN</span><b>UNHRC · Chair</b></li><li><span>2026 · IIMUN Coimbatore</span><b>UNICEF · Chair</b></li><li><span>2026 · IIMUN Tiruppur</span><b>UNGA · Vice-Chair</b></li><li><span>2026 · YBMUN</span><b>UNODC · Chair</b></li><li><span>2026 · IIMUN Vellore</span><b>UNCSW · Chair</b></li><li><span>2026 · Youthalic Salem HCMUN</span><b>UNGA · Chair</b></li></ol></div></div>
+      <div class="resume-actions"><a class="button button-primary" href="assets/resume/Mehul_Dinesh_Resume.pdf" download>Download engineering resume ↧</a><a class="button button-secondary" href="assets/resume/Mehul_Dinesh_MUN_Resume.pdf" download>Download MUN resume ↧</a></div>
+    </section>
+    <section class="about-section section-shell" id="about"><div class="section-index">07 / A LITTLE CONTEXT</div><div class="about-content"><h2>Grounded in curiosity.<br><em>Driven by people.</em></h2><div class="about-copy"><p>I graduated with a B.E. in Computer Science and Engineering (AI & ML) from PSG College of Technology, Coimbatore (2022–2026). My work moves between software engineering, applied AI research and collaborative leadership.</p><p>My toolkit spans Python, JavaScript, SQL, Bash, FastAPI, React, Node.js, RAG, Transformers, LangChain, Qdrant, MongoDB, PostgreSQL, Docker and GitHub Actions. I also hold LinkedIn Learning certificates in Model Context Protocol and Web Design & Development.</p><p>Outside the workbench: co-op games, story-driven adventures, anime and the occasional deep dive into a new interest.</p><div class="about-links"><a href="https://github.com/EgoisticPotato" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/mehuldinesh" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="mailto:mehul.dinu@gmail.com">Email ↗</a></div></div></div></section>
+
+    <section class="contact-section section-shell" id="contact"><div class="contact-orbit" aria-hidden="true"><span></span><span></span><span></span></div><div class="section-index">08 / CONTACT</div><div class="contact-content"><p>Have a problem worth exploring?</p><h2>Let's make<br><em>something matter.</em></h2><div class="contact-links"><a class="contact-email" href="mailto:mehul.dinu@gmail.com">mehul.dinu@gmail.com</a><a href="https://github.com/EgoisticPotato" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/mehuldinesh/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div><div class="contact-bottom"><span>COIMBATORE, INDIA</span><span>BUILT WITH INTENTION · 2026</span></div></section>
+  </main>
+  <footer class="footer section-shell"><a class="wordmark" href="#home"><span class="mark">M<span>.</span></span><span>MEHUL DINESH</span></a><span>© 2026 · THE FIELD</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
